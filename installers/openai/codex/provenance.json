@@ -10,8 +10,8 @@
       "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
     },
     "install.sh": {
-      "bytes": 43352,
-      "sha256": "b698d8eb50c0fbe0214ea57b5bf2af439054108404c6d2b872989db02f4bd574",
+      "bytes": 45052,
+      "sha256": "a1b306ce2341477eb7d1394055936020e2e1e2889ef02381b2265b57b37b991d",
       "source": "https://releases.openai.com/codex/install.sh"
     },
     "install.ps1": {
@@ -26,7 +26,7 @@
   },
   "script_baseline": {
     "kind": "official-live",
-    "checked_at": "2026-11-12T15:21:11.079832+00:00",
-    "previous_main_commit": "142c2c1ca8321660cd81610b60a03d97d82504ef"
+    "checked_at": "2026-12-09T21:11:31.196254+00:00",
+    "previous_main_commit": "d123defc8beb3d51960098af12e9f9f5ca4a55ad"
   }
 }
